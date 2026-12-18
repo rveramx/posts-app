@@ -19,7 +19,7 @@ export function ErrorState({
       <AppText variant="title">
         {offline ? "You are offline" : "Something went wrong"}
       </AppText>
-      <AppText color="muted">
+      <AppText color="onAccent">
         {offline
           ? "Check your connection and try again"
           : "There was a problem loading this"}
