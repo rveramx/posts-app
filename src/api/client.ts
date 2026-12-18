@@ -19,6 +19,7 @@ export class ApiError extends Error {
 
 export async function get<T>(url: string, config?: AxiosRequestConfig) {
   try {
+    console.log(url);
     const res = await http.get<T>(url, config);
     return res.data;
   } catch (error) {
