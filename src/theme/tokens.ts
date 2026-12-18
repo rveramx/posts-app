@@ -1,10 +1,10 @@
 export const palette = {
-  black: "#0e0e0e",
+  black: "#000000",
   gray900: "#16181D",
   gray600: "#535862",
   gray300: "#B4B8BF",
-  white: "#fbfbfb",
-  white50: "#FAF8F5",
+  white: "#FFFFFF",
+  white50: "#F3F3F3",
   white100: "#F0ECE6",
   primaryBlue: "#172965",
   secondaryBlue: "#2041ff",
