@@ -34,7 +34,7 @@ export default function PostScreen() {
   }
 
   const commentsFallback = comments.isPending ? (
-    <AppText color="muted">Loading comments…</AppText>
+    <AppText color="muted">Loading comments...</AppText>
   ) : comments.error ? (
     <ErrorState error={comments.error} onRetry={comments.refetch} />
   ) : (

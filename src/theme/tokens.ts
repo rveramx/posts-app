@@ -7,8 +7,8 @@ export const palette = {
   white50: "#F3F3F3",
   white100: "#F0ECE6",
   primaryBlue: "#172965",
-  secondaryBlue: "#2041ff",
-  errorRed: "#d33434",
+  secondaryBlue: "#2041FF",
+  errorRed: "#D33434",
 };
 
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 };

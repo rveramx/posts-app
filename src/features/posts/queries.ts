@@ -1,9 +1,8 @@
-import type { Post } from "@/api/posts";
 import * as postsApi from "@/api/posts";
 import { queryOptions, useQuery, useQueryClient } from "@tanstack/react-query";
 import { countCommentsByPost } from "./count-comments";
 
-export type PostWithCount = Post & { commentCount: number };
+export type PostWithCount = postsApi.Post & { commentCount: number };
 
 export const postQueries = {
   list: queryOptions({
@@ -61,6 +60,7 @@ export function usePostComments(postId: number) {
 
   return useQuery({
     ...postQueries.commentsOf(postId),
+    enabled: Number.isInteger(postId),
     placeholderData: () =>
       queryClient
         .getQueryData(postQueries.comments.queryKey)

@@ -14,7 +14,9 @@ jest.mock("expo-sqlite/kv-store", () => {
   };
 });
 
-beforeEach(async () => useFavorites.setState({ ids: [] }));
+beforeEach(() => {
+  useFavorites.setState({ ids: [] });
+});
 
 test("toggle adds an id, then removes it", () => {
   useFavorites.getState().toggle(7);

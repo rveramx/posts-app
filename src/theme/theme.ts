@@ -7,24 +7,24 @@ const light = {
     primary: palette.gray900,
     muted: palette.gray600,
     onAccent: palette.white,
+    error: palette.errorRed,
   },
   border: { subtle: palette.white100 },
   accent: { primary: palette.primaryBlue, secondary: palette.secondaryBlue },
-  status: { error: palette.errorRed },
 };
 
 export type ThemeColors = typeof light;
 
 const dark: ThemeColors = {
-  bg: { canvas: palette.gray300, surface: palette.black },
+  bg: { canvas: palette.black, surface: palette.gray900 },
   text: {
     primary: palette.white100,
-    muted: palette.white50,
-    onAccent: palette.black,
+    muted: palette.gray300,
+    onAccent: palette.white,
+    error: palette.errorRed,
   },
-  border: { subtle: palette.white50 },
-  accent: { primary: palette.primaryBlue, secondary: palette.secondaryBlue },
-  status: { error: palette.errorRed },
+  border: { subtle: palette.gray600 },
+  accent: { primary: palette.secondaryBlue, secondary: palette.secondaryBlue },
 };
 
 export function useColors() {

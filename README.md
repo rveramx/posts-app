@@ -8,6 +8,7 @@ feed with post info, search bar, persisted favorites and detail screen with comm
 This is a development build, won't run in Expo Go.
 
 ### Requirements:
+
 - Node LTS
 - Xcode with an iOS simulator
 - Android Studio with an emulator
@@ -45,6 +46,6 @@ owns, in this case the favorites functionality.
 
 ## AI use
 
-AI was used for scaffolding, boilerplate, tests, bug-identification reviews, documentation redaction review.
+AI was used for scaffolding, boilerplate, tests, bug-identification reviews, documentation drafting review.
 
 Decisions were deliberate and considered by me (Roland) on the specific requirements of the task and documented accordingly in code comments only where needed.
