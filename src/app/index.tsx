@@ -1,9 +1,10 @@
-import { Text, View, StyleSheet } from "react-native";
+import { AppText } from "@/components/app-text";
+import { StyleSheet, View } from "react-native";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <AppText>Edit src/app/index.tsx to edit this screen.</AppText>
     </View>
   );
 }

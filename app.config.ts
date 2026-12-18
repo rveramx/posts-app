@@ -32,6 +32,16 @@ const config: ExpoConfig = {
         imageWidth: 76,
       },
     ],
+    [
+      "expo-font",
+      {
+        fonts: [
+          "./assets/fonts/Manrope-Medium.ttf",
+          "./assets/fonts/Manrope-Regular.ttf",
+          "./assets/fonts/Manrope-SemiBold.ttf",
+        ],
+      },
+    ],
   ],
   experiments: {
     typedRoutes: true,
